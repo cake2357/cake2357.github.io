@@ -1,0 +1,9 @@
+{% assign articles = include.articles | sort: "date" | reverse %}
+<ul class="entry-list" role="list">
+  {% for article in articles %}
+  <li>
+    <a class="entry-title" href="{{ article.url | relative_url }}">{{ article.title | escape }}</a>
+    <time datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date | date: "%Y-%m-%d" }}</time>
+  </li>
+  {% endfor %}
+</ul>

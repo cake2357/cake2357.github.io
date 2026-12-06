@@ -1,14 +1,12 @@
 ---
 layout: default
-title: Tech memo
+title: 技術メモ
 permalink: /techmemo/
 ---
 
-# Tech memo
+# 技術メモ
+{: #tech-memo }
 
-{% assign sorted_techmemo = site.techmemo | sort: "date" | reverse %}
+[記事一覧に戻る]({{ '/blog/' | relative_url }})
 
-{% for post in sorted_techmemo %}
-- [{{ post.title }}]({{ post.url }})
-  ({{ post.date | date: "%Y-%m-%d" }})
-{% endfor %}
+{% include article-list.html articles=site.techmemo %}

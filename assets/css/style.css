@@ -1,0 +1,172 @@
+:root {
+  color-scheme: light;
+  --paper: #fafbf9;
+  --ink: #202b27;
+  --muted: #54625c;
+  --accent: #205849;
+  --line: #d7e0da;
+  --wash: #edf3ef;
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", sans-serif;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: min(100%, 49rem);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 5vw, 3rem);
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.75rem;
+  padding: 0.4rem 0.75rem;
+  color: var(--paper);
+  background: var(--accent);
+}
+
+.skip-link:not(:focus) {
+  clip-path: inset(50%);
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.site-name {
+  color: var(--ink);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.site-header ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header nav a {
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.site-header nav a:hover,
+.site-header nav [aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+main {
+  flex: 1;
+  padding: clamp(2rem, 8vw, 4.5rem) 0 clamp(3rem, 9vw, 5rem);
+}
+
+h1, h2, h3 {
+  line-height: 1.35;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.9rem, 5.5vw, 2.8rem);
+}
+
+.home-title {
+  font-size: clamp(1.5rem, 4.5vw, 2.125rem);
+  letter-spacing: -0.025em;
+}
+
+.intro {
+  max-width: 35rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.125rem;
+}
+
+h2 {
+  margin: 2.25rem 0 1rem;
+  font-size: 1.35rem;
+}
+
+.entry-list {
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.entry-list li {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.entry-title {
+  font-weight: 650;
+}
+
+.entry-list p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+time {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.post-heading {
+  margin-bottom: 2rem;
+}
+
+.post-heading h1 {
+  margin-bottom: 0.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+pre {
+  padding: 1rem;
+  overflow-x: auto;
+  background: var(--wash);
+}
+
+.site-footer {
+  padding: 1rem 0 1.75rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+}

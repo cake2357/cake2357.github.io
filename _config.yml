@@ -1,6 +1,7 @@
-title: cake2357の個人ページ
-description: Portfolio and Blog
-theme: jekyll-theme-architect
+title: cake2357
+description: 機械学習と数理最適化に関心があるcake2357の個人サイト。
+lang: ja
+github_url: https://github.com/cake2357
 
 collections:
   posts:

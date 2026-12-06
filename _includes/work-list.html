@@ -1,0 +1,8 @@
+<ul class="entry-list" role="list">
+  {% for work in include.works %}
+  <li>
+    <a class="entry-title" href="{{ work.url | escape }}">{{ work.title | escape }}</a>
+    <p>{{ work.description | escape }}</p>
+  </li>
+  {% endfor %}
+</ul>

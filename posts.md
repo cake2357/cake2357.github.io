@@ -6,9 +6,6 @@ permalink: /posts/
 
 # 雑記
 
-{% assign sorted_posts = site.posts | sort: "date" | reverse %}
+[記事一覧に戻る]({{ '/blog/' | relative_url }})
 
-{% for post in sorted_posts %}
-- [{{ post.title }}]({{ post.url }})
-  ({{ post.date | date: "%Y-%m-%d" }})
-{% endfor %}
+{% include article-list.html articles=site.posts %}

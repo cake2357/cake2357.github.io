@@ -12,4 +12,6 @@ permalink: /
 
 [制作物一覧]({{ '/works/' | relative_url }})
 
+[技術メモ]({{ '/techmemo/' | relative_url }})
+
 [雑記]({{ '/posts/' | relative_url }})

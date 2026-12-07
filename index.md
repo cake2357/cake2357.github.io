@@ -12,4 +12,4 @@ permalink: /
 
 [制作物一覧]({{ '/works/' | relative_url }})
 
-[記事一覧]({{ '/blog/' | relative_url }})
+[雑記]({{ '/posts/' | relative_url }})

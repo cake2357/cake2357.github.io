@@ -6,12 +6,10 @@ permalink: /
 
 <h1 class="home-title">{{ page.title | escape }}</h1>
 
-<p class="intro">機械学習と数理最適化に関心があります。Pythonで実装しながら、LLMやRAGについても学んでいます。</p>
-
-- 名前：cake2357
-- 関心分野：機械学習、数理最適化（特に連続最適化）
-- 使用言語：Python
-- 学習中のテーマ：LLM、RAG
+- 名前：cake2357(a.k.a ちあぷ〜)
+- 物理学修士（2017）: 量子系を対象にした数理工学手法の適用
+- Research Engineer | Machine Learning & Mathematical Engineering
+- 現在の主要なテーマ: 生成AI, Agent system
 
 [Jobs]({{ '/jobs/' | relative_url }})
 

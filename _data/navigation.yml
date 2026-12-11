@@ -1,6 +1,12 @@
 - title: ホーム
   url: /
-- title: 制作物
+- title: Jobs
+  url: /jobs/
+- title: Skills
+  url: /skills/
+- title: 制作物一覧
   url: /works/
-- title: 記事
-  url: /blog/
+- title: 技術メモ
+  url: /techmemo/
+- title: 雑記
+  url: /posts/

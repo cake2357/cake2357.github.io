@@ -4,7 +4,7 @@ title: プロフィール
 permalink: /
 ---
 
-<h2 class="home-title">{{ page.title | escape }}</h2>
+## プロフィール
 
 - 名前：cake2357(a.k.a ちあぷ〜)
 - 物理学修士（2017）

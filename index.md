@@ -7,9 +7,12 @@ permalink: /
 <h1 class="home-title">{{ page.title | escape }}</h1>
 
 - 名前：cake2357(a.k.a ちあぷ〜)
-- 物理学修士（2017）: 量子系を対象にした数理工学手法の適用
+- 物理学修士（2017）
 - Research Engineer | Machine Learning & Mathematical Engineering
 - 現在の主要なテーマ: 生成AI, Agent system
+- 漫画好き: ゆゆ式
+- ミステリ好き: 十角館の殺人、魔眼の筐の殺陣、占星術殺人事件、時計館の殺人
+- ゲーム好き: スプラトゥーン2、カービィ、ポケモン、マリオ、Minecraft
 
 [Jobs]({{ '/jobs/' | relative_url }})
 

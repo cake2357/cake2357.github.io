@@ -6,7 +6,7 @@ permalink: /
 
 ## プロフィール
 
-- 名前：cake2357(a.k.a ちあぷ〜)
+- 名前：cake2357
 - 物理学修士（2017）
 - Research Engineer | Machine Learning & Mathematical Engineering
 - 現在の主要なテーマ: 生成AI, Agent system

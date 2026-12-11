@@ -1,6 +1,6 @@
 ---
 layout: default
-title: cake2357の個人ページ
+title: プロフィール
 permalink: /
 ---
 
@@ -8,7 +8,14 @@ permalink: /
 
 <p class="intro">機械学習と数理最適化に関心があります。Pythonで実装しながら、LLMやRAGについても学んでいます。</p>
 
-[CV]({{ '/cv/' | relative_url }})
+- 名前：cake2357
+- 関心分野：機械学習、数理最適化（特に連続最適化）
+- 使用言語：Python
+- 学習中のテーマ：LLM、RAG
+
+[Jobs]({{ '/jobs/' | relative_url }})
+
+[Skills]({{ '/skills/' | relative_url }})
 
 [制作物一覧]({{ '/works/' | relative_url }})
 
